@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dearie — a warm photo journal for anything you love. Capture moments, share with family, keep memories close."
+    />
+    <title>Dearie — Photo journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cream: #fdf6ee;
+        --blush-light: #fae8df;
+        --warm-brown: #7a5c4a;
+        --ink: #3d2b1f;
+        --ink-light: #7a6358;
+        --white: #ffffff;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        font-family: "DM Sans", system-ui, sans-serif;
+        font-size: 1rem;
+        line-height: 1.7;
+        color: var(--ink);
+        background: var(--cream);
+      }
+
+      .wrap {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: clamp(2rem, 6vw, 4rem) clamp(1.25rem, 5vw, 2rem);
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .eyebrow {
+        font-size: 0.625rem;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink-light);
+        margin: 0 0 0.75rem;
+      }
+
+      h1 {
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(2.25rem, 6vw, 3rem);
+        font-weight: 300;
+        line-height: 1.1;
+        margin: 0 0 1rem;
+        color: var(--ink);
+      }
+
+      .tagline {
+        font-size: 1.125rem;
+        color: var(--ink-light);
+        margin: 0 0 2rem;
+      }
+
+      .card {
+        background: var(--white);
+        border-radius: 12px;
+        padding: 1.5rem 1.5rem 1.25rem;
+        box-shadow: 0 1px 0 rgba(61, 43, 31, 0.06);
+        border: 1px solid var(--blush-light);
+        margin-bottom: 2rem;
+      }
+
+      .card p {
+        margin: 0 0 1rem;
+      }
+
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 1.25rem;
+        font-family: inherit;
+        font-size: 0.875rem;
+        font-weight: 500;
+        text-decoration: none;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        background: var(--warm-brown);
+        color: var(--white);
+      }
+
+      .btn:hover {
+        filter: brightness(1.05);
+      }
+
+      .btn:focus-visible {
+        outline: 2px solid var(--warm-brown);
+        outline-offset: 2px;
+      }
+
+      .note {
+        font-size: 0.8125rem;
+        color: var(--ink-light);
+        margin: 0;
+      }
+
+      footer {
+        margin-top: auto;
+        padding-top: 2rem;
+        font-size: 0.8125rem;
+        color: var(--ink-light);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <p class="eyebrow">Photo journal</p>
+      <h1>Dearie</h1>
+      <p class="tagline">A warm place for photos and stories — for anything you love.</p>
+
+      <div class="card">
+        <p>
+          Keep milestones, everyday moments, and little details in one journal. Invite
+          family to contribute or follow along — without the noise of a social feed.
+        </p>
+        <p>Available on iOS. Sign in with Apple or Google when you open the app.</p>
+      </div>
+
+      <div class="actions">
+        <!-- Replace # with your App Store URL when ready -->
+        <a class="btn" href="#">Download on the App Store</a>
+      </div>
+
+      <footer>
+        <span>© Dearie</span>
+      </footer>
+    </main>
+  </body>
+</html>
